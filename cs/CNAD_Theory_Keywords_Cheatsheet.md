@@ -1,4 +1,4 @@
-# CNAD Theory Exam — Ctrl+F Keyword Cheatsheet
+# CNAD Theory Exam
 
 ET0745 | Chapters 1–3 + Labs 1–3 | Short exam-ready answers
 

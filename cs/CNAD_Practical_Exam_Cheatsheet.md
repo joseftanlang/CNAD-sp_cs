@@ -1,8 +1,5 @@
 # CNAD Practical Exam — Workflow Cheatsheet
 
-> ET0745 | Labs 1–3 | Node.js / Express / Git / GitHub / cURL / Postman  
-> **Exam briefing (interpreted):** clone starter monolith → refactor Service 1 and Service 2 on `master` → create/push user-ID bugfix branch → create/push Service 3 branch → merge both into `master` → push and verify. Two theory questions may also appear.  
-> **Important:** Service names, exact routes, the user-ID bug and Service 3 query are **not supplied**. Templates below are examples; preserve the actual starter code and follow any supplied query specification. **Lab 3** supports modular routing and Git branching; **Labs 1–2** support server setup, validation and API testing.
 
 ## 0. Workflow checklist
 
