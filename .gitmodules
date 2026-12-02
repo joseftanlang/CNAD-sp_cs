@@ -1,0 +1,3 @@
+[submodule "mock/moc_test/moc_test_cnad"]
+	path = mock/moc_test/moc_test_cnad
+	url = https://github.com/joseftanlang/moc_test_cnad.git
